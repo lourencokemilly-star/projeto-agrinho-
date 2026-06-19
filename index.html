@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho - Meio Ambiente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agrinho: Cuidando do Nosso Planeta</h1>
+        <p>Pequenas ações geram grandes transformações na natureza!</p>
+    </header>
+
+    <main class="container">
+        <section class="card" id="arvore">
+            <div class="icone">🌳</div>
+            <h2>Árvores</h2>
+            <p>São os pulmões do mundo. Elas purificam o ar, regulam o clima e servem de abrigo para milhares de espécies.</p>
+            <button onclick="mostrarDica('arvore')">Como ajudar?</button>
+        </section>
+
+        <section class="card" id="flor">
+            <div class="icone">🌻</div>
+            <h2>Flores</h2>
+            <p>Essenciais para a polinização e a manutenção da biodiversidade. Proteger a flora é garantir o futuro das abelhas e alimentos.</p>
+            <button onclick="mostrarDica('flor')">Como ajudar?</button>
+        </section>
+
+        <section class="card" id="lixo">
+            <div class="icone">♻️</div>
+            <h2>Lixo e Reciclagem</h2>
+            <p>O descarte incorreto polui o solo e a água. Reduzir, reutilizar e reciclar são passos urgentes para o nosso dia a dia.</p>
+            <button onclick="mostrarDica('lixo')">Como ajudar?</button>
+        </section>
+
+        <section class="card" id="oceano">
+            <div class="icone">🌊</div>
+            <h2>Oceanos</h2>
+            <p>Cobrem a maior parte do planeta e produzem a maior parte do oxigênio que respiramos. Precisamos mantê-los livres de plástico.</p>
+            <button onclick="mostrarDica('oceano')">Como ajudar?</button>
+        </section>
+    </main>
+
+    <div id="painel-dica" class="escondido">
+        <div class="conteudo-dica">
+            <span class="fechar" onclick="fecharPainel()">&times;</span>
+            <p id="texto-dica"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Meio Ambiente. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
